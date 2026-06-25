@@ -1,0 +1,3546 @@
+{
+  "source": "StandardizingMeasuresRound1 - Round1Tentative.csv",
+  "generatedFrom": "public CSV",
+  "categories": [
+    {
+      "name": "INTERVENTION CHARACTERISTICS",
+      "subcategories": [
+        {
+          "name": "TARGET POPULATION",
+          "items": [
+            {
+              "name": "TARGET POPULATION",
+              "clinicalPurposes": 16,
+              "academicPurposes": 12,
+              "econPurposes": 14,
+              "totalUniqueExperts": 28,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Primary indication",
+              "clinicalPurposes": 6,
+              "academicPurposes": 4,
+              "econPurposes": 10,
+              "totalUniqueExperts": 14,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Inclusion & exclusion criteria",
+              "clinicalPurposes": 10,
+              "academicPurposes": 9,
+              "econPurposes": 4,
+              "totalUniqueExperts": 17,
+              "classification": "All Purposes"
+            }
+          ]
+        },
+        {
+          "name": "PHARMACOLOGICAL INTERVENTION",
+          "items": [
+            {
+              "name": "PHARMACOLOGICAL INTERVENTION",
+              "clinicalPurposes": 25,
+              "academicPurposes": 32,
+              "econPurposes": 23,
+              "totalUniqueExperts": 48,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Drug details",
+              "clinicalPurposes": 22,
+              "academicPurposes": 29,
+              "econPurposes": 17,
+              "totalUniqueExperts": 39,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Dose",
+              "clinicalPurposes": 22,
+              "academicPurposes": 27,
+              "econPurposes": 13,
+              "totalUniqueExperts": 36,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Drug formulation & batch number",
+              "clinicalPurposes": 12,
+              "academicPurposes": 17,
+              "econPurposes": 15,
+              "totalUniqueExperts": 26,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Route of administration",
+              "clinicalPurposes": 16,
+              "academicPurposes": 16,
+              "econPurposes": 7,
+              "totalUniqueExperts": 22,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Drug testing process and results, if conducted",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 3,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Number of doses",
+              "clinicalPurposes": 6,
+              "academicPurposes": 9,
+              "econPurposes": 8,
+              "totalUniqueExperts": 18,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Frequency of dosing",
+              "clinicalPurposes": 8,
+              "academicPurposes": 10,
+              "econPurposes": 8,
+              "totalUniqueExperts": 20,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Co-administered substances",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Drug wash-outs",
+              "clinicalPurposes": 1,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Food and fluid intake timing relative to dosing",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "PSYCHOSOCIAL INTERVENTION",
+          "items": [
+            {
+              "name": "PSYCHOSOCIAL INTERVENTION",
+              "clinicalPurposes": 38,
+              "academicPurposes": 31,
+              "econPurposes": 27,
+              "totalUniqueExperts": 51,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Non-drug treatment protocol",
+              "clinicalPurposes": 35,
+              "academicPurposes": 28,
+              "econPurposes": 25,
+              "totalUniqueExperts": 50,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Type of psychological support provided",
+              "clinicalPurposes": 18,
+              "academicPurposes": 15,
+              "econPurposes": 6,
+              "totalUniqueExperts": 27,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Planned number of non-drug treatment/support sessions",
+              "clinicalPurposes": 16,
+              "academicPurposes": 13,
+              "econPurposes": 12,
+              "totalUniqueExperts": 26,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Total hours of psychotherapy/support",
+              "clinicalPurposes": 6,
+              "academicPurposes": 4,
+              "econPurposes": 3,
+              "totalUniqueExperts": 12,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Group or individual treatment model",
+              "clinicalPurposes": 3,
+              "academicPurposes": 2,
+              "econPurposes": 4,
+              "totalUniqueExperts": 8,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Educational resources offered",
+              "clinicalPurposes": 5,
+              "academicPurposes": 1,
+              "econPurposes": 4,
+              "totalUniqueExperts": 7,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Psychological care manual used",
+              "clinicalPurposes": 3,
+              "academicPurposes": 5,
+              "econPurposes": 0,
+              "totalUniqueExperts": 7,
+              "classification": "Academic"
+            },
+            {
+              "name": "Spiritual care provided",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Virtual and/or in-person format",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Consistency of facilitators across treatment course",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Cofacilitation",
+              "clinicalPurposes": 5,
+              "academicPurposes": 4,
+              "econPurposes": 5,
+              "totalUniqueExperts": 10,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Client-to-facilitator ratio",
+              "clinicalPurposes": 4,
+              "academicPurposes": 3,
+              "econPurposes": 4,
+              "totalUniqueExperts": 8,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Roles of cofacilitators",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Diversity of facilitators present",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "RISK MANAGEMENT AND SAFETY",
+          "items": [
+            {
+              "name": "RISK MANAGEMENT AND SAFETY",
+              "clinicalPurposes": 16,
+              "academicPurposes": 18,
+              "econPurposes": 4,
+              "totalUniqueExperts": 28,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Informed consent process",
+              "clinicalPurposes": 7,
+              "academicPurposes": 14,
+              "econPurposes": 3,
+              "totalUniqueExperts": 20,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Availability of post-psychedelic care",
+              "clinicalPurposes": 6,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 6,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Physical touch protocol",
+              "clinicalPurposes": 3,
+              "academicPurposes": 2,
+              "econPurposes": 1,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Planned emergency protocol",
+              "clinicalPurposes": 3,
+              "academicPurposes": 3,
+              "econPurposes": 0,
+              "totalUniqueExperts": 6,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Ethical violation reporting",
+              "clinicalPurposes": 1,
+              "academicPurposes": 3,
+              "econPurposes": 1,
+              "totalUniqueExperts": 5,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "FIDELITY AND QUALITY ASSURANCE",
+          "items": [
+            {
+              "name": "FIDELITY AND QUALITY ASSURANCE",
+              "clinicalPurposes": 14,
+              "academicPurposes": 9,
+              "econPurposes": 4,
+              "totalUniqueExperts": 20,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Session-level fidelity rating",
+              "clinicalPurposes": 11,
+              "academicPurposes": 6,
+              "econPurposes": 2,
+              "totalUniqueExperts": 13,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Participant rating of treatment fidelity",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Evidence of adherence to specific regulatory requirements",
+              "clinicalPurposes": 2,
+              "academicPurposes": 2,
+              "econPurposes": 3,
+              "totalUniqueExperts": 6,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Risk of bias assessment",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "RESEARCH METHODOLOGY",
+          "items": [
+            {
+              "name": "RESEARCH METHODOLOGY",
+              "clinicalPurposes": 3,
+              "academicPurposes": 32,
+              "econPurposes": 3,
+              "totalUniqueExperts": 33,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Study design",
+              "clinicalPurposes": 1,
+              "academicPurposes": 19,
+              "econPurposes": 2,
+              "totalUniqueExperts": 20,
+              "classification": "Academic"
+            },
+            {
+              "name": "Planned sample size",
+              "clinicalPurposes": 0,
+              "academicPurposes": 2,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Power calculations",
+              "clinicalPurposes": 0,
+              "academicPurposes": 3,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Blinding procedure",
+              "clinicalPurposes": 1,
+              "academicPurposes": 12,
+              "econPurposes": 0,
+              "totalUniqueExperts": 12,
+              "classification": "Academic"
+            },
+            {
+              "name": "Comparator intervention details (dose, type, schedule)",
+              "clinicalPurposes": 1,
+              "academicPurposes": 9,
+              "econPurposes": 1,
+              "totalUniqueExperts": 10,
+              "classification": "Academic"
+            },
+            {
+              "name": "Blind integrity",
+              "clinicalPurposes": 0,
+              "academicPurposes": 20,
+              "econPurposes": 1,
+              "totalUniqueExperts": 21,
+              "classification": "Academic"
+            },
+            {
+              "name": "Transparency in data methods and publishing",
+              "clinicalPurposes": 2,
+              "academicPurposes": 5,
+              "econPurposes": 0,
+              "totalUniqueExperts": 7,
+              "classification": "Academic"
+            },
+            {
+              "name": "Pre-registration of hypotheses and analysis plan",
+              "clinicalPurposes": 1,
+              "academicPurposes": 7,
+              "econPurposes": 0,
+              "totalUniqueExperts": 8,
+              "classification": "Academic"
+            },
+            {
+              "name": "Procedures for missing data",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Ethics board review",
+              "clinicalPurposes": 0,
+              "academicPurposes": 5,
+              "econPurposes": 0,
+              "totalUniqueExperts": 5,
+              "classification": "Academic"
+            },
+            {
+              "name": "Data storage & availability",
+              "clinicalPurposes": 1,
+              "academicPurposes": 3,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Placebo response characterization",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Research funding source(s)",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "HEALTHCARE DELIVERY",
+          "items": [
+            {
+              "name": "HEALTHCARE DELIVERY",
+              "clinicalPurposes": 5,
+              "academicPurposes": 2,
+              "econPurposes": 34,
+              "totalUniqueExperts": 35,
+              "classification": "Clinical + Economic"
+            },
+            {
+              "name": "Cost breakdown (drugs, staffing, facilities, overhead)",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 28,
+              "totalUniqueExperts": 28,
+              "classification": "Economic"
+            },
+            {
+              "name": "Cost to participant",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 4,
+              "totalUniqueExperts": 4,
+              "classification": "Economic"
+            },
+            {
+              "name": "Cost of therapy to insurer",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 3,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Payment (public payer, insurance coverage, self-pay, in or out of network)",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 12,
+              "totalUniqueExperts": 12,
+              "classification": "Economic"
+            },
+            {
+              "name": "Insurance coverage applications, approvals, and rejections",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 5,
+              "totalUniqueExperts": 5,
+              "classification": "Economic"
+            },
+            {
+              "name": "Staffing numbers and organization",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 6,
+              "totalUniqueExperts": 7,
+              "classification": "Economic"
+            },
+            {
+              "name": "Care delivery barriers and challenges",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 4,
+              "totalUniqueExperts": 5,
+              "classification": "Economic"
+            },
+            {
+              "name": "Typical waitlist times",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 6,
+              "totalUniqueExperts": 6,
+              "classification": "Economic"
+            },
+            {
+              "name": "Coordination with external providers, peer supports, and social services",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 2,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Referral pathway",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 5,
+              "totalUniqueExperts": 5,
+              "classification": "Economic"
+            },
+            {
+              "name": "Description of business model (if for-profit)",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 2,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Facilitator salary and other compensation",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 5,
+              "totalUniqueExperts": 5,
+              "classification": "Economic"
+            }
+          ]
+        },
+        {
+          "name": "THERAPEUTIC ENVIRONMENT",
+          "items": [
+            {
+              "name": "THERAPEUTIC ENVIRONMENT",
+              "clinicalPurposes": 22,
+              "academicPurposes": 22,
+              "econPurposes": 19,
+              "totalUniqueExperts": 41,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Music use",
+              "clinicalPurposes": 3,
+              "academicPurposes": 6,
+              "econPurposes": 1,
+              "totalUniqueExperts": 9,
+              "classification": "Academic"
+            },
+            {
+              "name": "Site location",
+              "clinicalPurposes": 4,
+              "academicPurposes": 2,
+              "econPurposes": 8,
+              "totalUniqueExperts": 13,
+              "classification": "Clinical + Economic"
+            },
+            {
+              "name": "Academic, community, private clinic, inpatient/outpatient",
+              "clinicalPurposes": 3,
+              "academicPurposes": 2,
+              "econPurposes": 6,
+              "totalUniqueExperts": 10,
+              "classification": "Economic"
+            },
+            {
+              "name": "Indoors or outdoors",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Dosing room description",
+              "clinicalPurposes": 0,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Lighting",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Art & decorations",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Sensory modulation beyond eyeshades (aromatherapy, weighted blankets)",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Eyeshade use",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "FACILITATOR CHARACTERISTICS",
+          "items": [
+            {
+              "name": "FACILITATOR CHARACTERISTICS",
+              "clinicalPurposes": 22,
+              "academicPurposes": 21,
+              "econPurposes": 16,
+              "totalUniqueExperts": 35,
+              "classification": "All Purposes"
+            }
+          ]
+        },
+        {
+          "name": "PROVIDER CHARACTERISTICS",
+          "items": [
+            {
+              "name": "Facilitator demographics",
+              "clinicalPurposes": 5,
+              "academicPurposes": 3,
+              "econPurposes": 7,
+              "totalUniqueExperts": 9,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Age",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Sex/gender",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 2,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Race/ethnicity",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 3,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Socioeconomic status",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Level of education",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Languages spoken",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 2,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Facilitator's expertise",
+              "clinicalPurposes": 19,
+              "academicPurposes": 17,
+              "econPurposes": 15,
+              "totalUniqueExperts": 33,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Facilitator type (clinician, researcher, etc.)",
+              "clinicalPurposes": 2,
+              "academicPurposes": 3,
+              "econPurposes": 4,
+              "totalUniqueExperts": 7,
+              "classification": "Economic"
+            },
+            {
+              "name": "Facilitator's psychotheraeutic orientation and training",
+              "clinicalPurposes": 7,
+              "academicPurposes": 9,
+              "econPurposes": 3,
+              "totalUniqueExperts": 12,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Years of practice (psychedelic & non-psychedelic)",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Personal history of psychedelic use",
+              "clinicalPurposes": 2,
+              "academicPurposes": 3,
+              "econPurposes": 2,
+              "totalUniqueExperts": 5,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Training & competency in therapeutic use of music",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Certifications, credentials, and licenses",
+              "clinicalPurposes": 15,
+              "academicPurposes": 6,
+              "econPurposes": 9,
+              "totalUniqueExperts": 21,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Facilitator training program for the specific intervention",
+              "clinicalPurposes": 11,
+              "academicPurposes": 11,
+              "econPurposes": 5,
+              "totalUniqueExperts": 18,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Ongoing training and supervision (format, frequency)",
+              "clinicalPurposes": 5,
+              "academicPurposes": 1,
+              "econPurposes": 2,
+              "totalUniqueExperts": 6,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Facilitator's potential biases",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Facilitator's treatment expectations",
+              "clinicalPurposes": 0,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PARTICIPANT CHARACTERISTICS",
+      "subcategories": [
+        {
+          "name": "SOCIODEMOGRAPHIC CHARACTERISTICS",
+          "items": [
+            {
+              "name": "SOCIODEMOGRAPHIC CHARACTERISTICS",
+              "clinicalPurposes": 26,
+              "academicPurposes": 42,
+              "econPurposes": 39,
+              "totalUniqueExperts": 64,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Age",
+              "clinicalPurposes": 9,
+              "academicPurposes": 18,
+              "econPurposes": 13,
+              "totalUniqueExperts": 27,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Sex",
+              "clinicalPurposes": 4,
+              "academicPurposes": 7,
+              "econPurposes": 7,
+              "totalUniqueExperts": 13,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Gender",
+              "clinicalPurposes": 6,
+              "academicPurposes": 14,
+              "econPurposes": 10,
+              "totalUniqueExperts": 20,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Sexual orientation",
+              "clinicalPurposes": 2,
+              "academicPurposes": 3,
+              "econPurposes": 4,
+              "totalUniqueExperts": 6,
+              "classification": "Economic"
+            },
+            {
+              "name": "Race/ethnicity",
+              "clinicalPurposes": 7,
+              "academicPurposes": 15,
+              "econPurposes": 12,
+              "totalUniqueExperts": 26,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Language(s)",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 2,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Education",
+              "clinicalPurposes": 4,
+              "academicPurposes": 9,
+              "econPurposes": 8,
+              "totalUniqueExperts": 15,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Marital status",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "State-level location",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 3,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Zip code",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 3,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Socioeconomic status (income and debts)",
+              "clinicalPurposes": 5,
+              "academicPurposes": 9,
+              "econPurposes": 18,
+              "totalUniqueExperts": 26,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Employment or disability status",
+              "clinicalPurposes": 2,
+              "academicPurposes": 3,
+              "econPurposes": 5,
+              "totalUniqueExperts": 8,
+              "classification": "Economic"
+            },
+            {
+              "name": "Health insurance status and type",
+              "clinicalPurposes": 0,
+              "academicPurposes": 2,
+              "econPurposes": 9,
+              "totalUniqueExperts": 11,
+              "classification": "Economic"
+            },
+            {
+              "name": "Veteran status",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "SOCIAL DETERMINANTS",
+          "items": [
+            {
+              "name": "SOCIAL DETERMINANTS",
+              "clinicalPurposes": 7,
+              "academicPurposes": 4,
+              "econPurposes": 8,
+              "totalUniqueExperts": 12,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Current stressors",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Housing situation & stabilty",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 2,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Food security",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Specific accessibility and support needs",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 3,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Caregiving responsibilities",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Availability of social support",
+              "clinicalPurposes": 6,
+              "academicPurposes": 2,
+              "econPurposes": 2,
+              "totalUniqueExperts": 8,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Important members of social network",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Participant's social network's awareness of their treatment and openness to it",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Pragmatic support available from social network (transportation, accompaniment)",
+              "clinicalPurposes": 3,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Participant's existing care access",
+              "clinicalPurposes": 3,
+              "academicPurposes": 0,
+              "econPurposes": 3,
+              "totalUniqueExperts": 5,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Primary care access",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 2,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Psychological care access (e.g., a current therapist)",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Access to reliable health education",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "HEALTH BEHAVIOURS & SUBSTANCE USE",
+          "items": [
+            {
+              "name": "HEALTH BEHAVIOURS & SUBSTANCE USE",
+              "clinicalPurposes": 21,
+              "academicPurposes": 27,
+              "econPurposes": 10,
+              "totalUniqueExperts": 39,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Current substance use",
+              "clinicalPurposes": 12,
+              "academicPurposes": 7,
+              "econPurposes": 1,
+              "totalUniqueExperts": 17,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Current use of alcohol, cannabis, opioids, tobacco, other substances",
+              "clinicalPurposes": 5,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 7,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Past substance use",
+              "clinicalPurposes": 12,
+              "academicPurposes": 23,
+              "econPurposes": 8,
+              "totalUniqueExperts": 29,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Past psychedelic use (substance, frequency, context, experience, adverse reactions)",
+              "clinicalPurposes": 10,
+              "academicPurposes": 21,
+              "econPurposes": 7,
+              "totalUniqueExperts": 26,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Past use of alcohol, cannabis, opioids, tobacco, other substances",
+              "clinicalPurposes": 0,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Relationship to substances",
+              "clinicalPurposes": 1,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Lifestyle",
+              "clinicalPurposes": 3,
+              "academicPurposes": 2,
+              "econPurposes": 2,
+              "totalUniqueExperts": 5,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Diet quality & dietary habits",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Sleep quality & habits",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Exercise & physical activity habits",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "PSYCHOSOCIAL HISTORY",
+          "items": [
+            {
+              "name": "PSYCHOSOCIAL HISTORY",
+              "clinicalPurposes": 10,
+              "academicPurposes": 7,
+              "econPurposes": 5,
+              "totalUniqueExperts": 17,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "History of trauma and adverse childhood experiences",
+              "clinicalPurposes": 5,
+              "academicPurposes": 5,
+              "econPurposes": 1,
+              "totalUniqueExperts": 9,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Spiritual background and religious beliefs",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Cultural background",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Health literacy and beliefs",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Personality",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Openness",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Trait absorption",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Attachment style",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Relationship history",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Judicial history",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Suggestibility & vulnerability to undue influence",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Developmental history",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BASELINE ASSESSMENT",
+      "subcategories": [
+        {
+          "name": "PSYCHIATRIC EVALUATION",
+          "items": [
+            {
+              "name": "PSYCHIATRIC EVALUATION",
+              "clinicalPurposes": 46,
+              "academicPurposes": 41,
+              "econPurposes": 29,
+              "totalUniqueExperts": 61,
+              "classification": "All Purposes"
+            }
+          ]
+        },
+        {
+          "name": "PSYCHIATRIC HISTORY",
+          "items": [
+            {
+              "name": "Psychiatric history",
+              "clinicalPurposes": 44,
+              "academicPurposes": 34,
+              "econPurposes": 23,
+              "totalUniqueExperts": 56,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Psychiatric diagnostic codes",
+              "clinicalPurposes": 21,
+              "academicPurposes": 18,
+              "econPurposes": 17,
+              "totalUniqueExperts": 32,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Psychiatric illness(es) severity",
+              "clinicalPurposes": 6,
+              "academicPurposes": 5,
+              "econPurposes": 3,
+              "totalUniqueExperts": 11,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Duration of psychiatric illness(es)",
+              "clinicalPurposes": 1,
+              "academicPurposes": 3,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Current/past history of specific psychiatric disorders",
+              "clinicalPurposes": 20,
+              "academicPurposes": 15,
+              "econPurposes": 7,
+              "totalUniqueExperts": 30,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Psychotic disorder",
+              "clinicalPurposes": 10,
+              "academicPurposes": 5,
+              "econPurposes": 2,
+              "totalUniqueExperts": 13,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Anxiety disorder",
+              "clinicalPurposes": 6,
+              "academicPurposes": 5,
+              "econPurposes": 1,
+              "totalUniqueExperts": 9,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Depressive disorders",
+              "clinicalPurposes": 7,
+              "academicPurposes": 5,
+              "econPurposes": 1,
+              "totalUniqueExperts": 10,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Post-traumatic stress disorder",
+              "clinicalPurposes": 2,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Bipolar disorder",
+              "clinicalPurposes": 6,
+              "academicPurposes": 3,
+              "econPurposes": 2,
+              "totalUniqueExperts": 8,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Substance use disorders",
+              "clinicalPurposes": 4,
+              "academicPurposes": 4,
+              "econPurposes": 2,
+              "totalUniqueExperts": 9,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Personality disorder",
+              "clinicalPurposes": 3,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Obsessive compulsive disorder",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Current/past history of specific psychiatric symptoms",
+              "clinicalPurposes": 11,
+              "academicPurposes": 6,
+              "econPurposes": 3,
+              "totalUniqueExperts": 16,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Panic",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Paranoia",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Mania or hypomania",
+              "clinicalPurposes": 3,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 5,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Suicidality/self-harm",
+              "clinicalPurposes": 8,
+              "academicPurposes": 4,
+              "econPurposes": 2,
+              "totalUniqueExperts": 12,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Dissociation",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Psychiatric treatments",
+              "clinicalPurposes": 26,
+              "academicPurposes": 26,
+              "econPurposes": 15,
+              "totalUniqueExperts": 43,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Past psychiatric treatments",
+              "clinicalPurposes": 8,
+              "academicPurposes": 11,
+              "econPurposes": 8,
+              "totalUniqueExperts": 21,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Current psychiatric medications",
+              "clinicalPurposes": 22,
+              "academicPurposes": 19,
+              "econPurposes": 9,
+              "totalUniqueExperts": 34,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "SSRIs/SNRIs",
+              "clinicalPurposes": 4,
+              "academicPurposes": 3,
+              "econPurposes": 0,
+              "totalUniqueExperts": 6,
+              "classification": "Clinical"
+            },
+            {
+              "name": "MAOIs",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "QT-prolonging medications",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Antipsychotics",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Benzodiazepines",
+              "clinicalPurposes": 0,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Stimulants",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Mood stabilizers",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Perceptions of current/past psychiatric treatments",
+              "clinicalPurposes": 3,
+              "academicPurposes": 5,
+              "econPurposes": 2,
+              "totalUniqueExperts": 7,
+              "classification": "Academic"
+            },
+            {
+              "name": "Family psychiatric history",
+              "clinicalPurposes": 8,
+              "academicPurposes": 4,
+              "econPurposes": 4,
+              "totalUniqueExperts": 10,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Family history of suicidality",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Family history of psychosis",
+              "clinicalPurposes": 4,
+              "academicPurposes": 1,
+              "econPurposes": 2,
+              "totalUniqueExperts": 6,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Family history of bipolarity",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Family history of substance abuse",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "MEDICAL EVALUATION",
+          "items": [
+            {
+              "name": "MEDICAL EVALUATION",
+              "clinicalPurposes": 34,
+              "academicPurposes": 31,
+              "econPurposes": 14,
+              "totalUniqueExperts": 47,
+              "classification": "All Purposes"
+            }
+          ]
+        },
+        {
+          "name": "MEDICAL HISTORY",
+          "items": [
+            {
+              "name": "Weight",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Menstrual cycle phase",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Pregnancy/breastfeeding status",
+              "clinicalPurposes": 3,
+              "academicPurposes": 2,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Screening laboratory investigations",
+              "clinicalPurposes": 3,
+              "academicPurposes": 3,
+              "econPurposes": 0,
+              "totalUniqueExperts": 5,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Liver function tests",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Renal function",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Urine testing",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Medical history",
+              "clinicalPurposes": 27,
+              "academicPurposes": 21,
+              "econPurposes": 9,
+              "totalUniqueExperts": 37,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Medical diagnostic codes",
+              "clinicalPurposes": 5,
+              "academicPurposes": 5,
+              "econPurposes": 4,
+              "totalUniqueExperts": 9,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Medical illness(es) severity",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Current/past history of specific medical conditions",
+              "clinicalPurposes": 11,
+              "academicPurposes": 7,
+              "econPurposes": 3,
+              "totalUniqueExperts": 15,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Seizure disorders",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Uncontrolled hypertension",
+              "clinicalPurposes": 1,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Cardiovascular disease",
+              "clinicalPurposes": 8,
+              "academicPurposes": 4,
+              "econPurposes": 1,
+              "totalUniqueExperts": 10,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Brain injury screening",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Allergies",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 2,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Medical treatments",
+              "clinicalPurposes": 21,
+              "academicPurposes": 19,
+              "econPurposes": 10,
+              "totalUniqueExperts": 33,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Non-psychiatric medications",
+              "clinicalPurposes": 20,
+              "academicPurposes": 17,
+              "econPurposes": 7,
+              "totalUniqueExperts": 29,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Supplements and wellness aids",
+              "clinicalPurposes": 4,
+              "academicPurposes": 2,
+              "econPurposes": 2,
+              "totalUniqueExperts": 4,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Family medical history",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 3,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Family cardiac history",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "INDIVIDUALIZED RISK-BENEFIT EVALUATION",
+          "items": [
+            {
+              "name": "INDIVIDUALIZED RISK-BENEFIT EVALUATION",
+              "clinicalPurposes": 24,
+              "academicPurposes": 11,
+              "econPurposes": 8,
+              "totalUniqueExperts": 29,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Overall risk evaluation",
+              "clinicalPurposes": 22,
+              "academicPurposes": 10,
+              "econPurposes": 7,
+              "totalUniqueExperts": 28,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Psychiatric adverse event risk",
+              "clinicalPurposes": 13,
+              "academicPurposes": 7,
+              "econPurposes": 2,
+              "totalUniqueExperts": 18,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Risk of suicidality/self-harm",
+              "clinicalPurposes": 11,
+              "academicPurposes": 4,
+              "econPurposes": 1,
+              "totalUniqueExperts": 15,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Violence risk",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Substance abuse/addiction risks",
+              "clinicalPurposes": 7,
+              "academicPurposes": 1,
+              "econPurposes": 2,
+              "totalUniqueExperts": 8,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Medical adverse event risk",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Drug interaction risk",
+              "clinicalPurposes": 2,
+              "academicPurposes": 2,
+              "econPurposes": 1,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Overall suitability assessment",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Foreseen needs for additional support",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Participant capacity for consent & communication",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "PARTICIPANT MINDSET",
+          "items": [
+            {
+              "name": "PARTICIPANT MINDSET",
+              "clinicalPurposes": 21,
+              "academicPurposes": 26,
+              "econPurposes": 12,
+              "totalUniqueExperts": 42,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Expectancy and credibility",
+              "clinicalPurposes": 13,
+              "academicPurposes": 20,
+              "econPurposes": 2,
+              "totalUniqueExperts": 27,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Reason(s) for seeking psychedelic therapy",
+              "clinicalPurposes": 1,
+              "academicPurposes": 3,
+              "econPurposes": 3,
+              "totalUniqueExperts": 5,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Dose intentions",
+              "clinicalPurposes": 5,
+              "academicPurposes": 3,
+              "econPurposes": 2,
+              "totalUniqueExperts": 8,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Pre-dose readiness",
+              "clinicalPurposes": 6,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 7,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Feelings of preparedness",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Tolerance of uncertainty",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Readiness to surrender",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Trust in self, in body, and in others",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Preferences for treatment",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 3,
+              "totalUniqueExperts": 6,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Goals for treatment",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Knowledge and views of psychedelic therapy",
+              "clinicalPurposes": 1,
+              "academicPurposes": 3,
+              "econPurposes": 1,
+              "totalUniqueExperts": 5,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Perceived mechanisms of change",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Feelings of stigma",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Exposure to psychedelic media",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Hopes and vision for the future",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SAFETY MONITORING AND ADHERENCE",
+      "subcategories": [
+        {
+          "name": "RETENTION & COMPLIANCE",
+          "items": [
+            {
+              "name": "RETENTION & COMPLIANCE",
+              "clinicalPurposes": 22,
+              "academicPurposes": 23,
+              "econPurposes": 14,
+              "totalUniqueExperts": 39,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "PRISMA-style flow of referrals, screenings, treatments, dropouts",
+              "clinicalPurposes": 7,
+              "academicPurposes": 14,
+              "econPurposes": 8,
+              "totalUniqueExperts": 21,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Reasons for drop-outs",
+              "clinicalPurposes": 0,
+              "academicPurposes": 7,
+              "econPurposes": 3,
+              "totalUniqueExperts": 8,
+              "classification": "Academic"
+            },
+            {
+              "name": "Follow up on drop-outs",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Visit dates, times, and durations",
+              "clinicalPurposes": 7,
+              "academicPurposes": 5,
+              "econPurposes": 7,
+              "totalUniqueExperts": 13,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Adherence to protocol",
+              "clinicalPurposes": 11,
+              "academicPurposes": 11,
+              "econPurposes": 1,
+              "totalUniqueExperts": 18,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Visit attendance",
+              "clinicalPurposes": 2,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Medication washout period compliance",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Protocol deviations (major or minor; unblinding)",
+              "clinicalPurposes": 5,
+              "academicPurposes": 8,
+              "econPurposes": 0,
+              "totalUniqueExperts": 11,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Participant's preparation and integration activities",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Ability to contextualize psychedelic experience",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-dosing avoidance",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Evaluation of participant engagement",
+              "clinicalPurposes": 3,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "DOSING SAFETY",
+          "items": [
+            {
+              "name": "DOSING SAFETY",
+              "clinicalPurposes": 25,
+              "academicPurposes": 21,
+              "econPurposes": 13,
+              "totalUniqueExperts": 37,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Dosing session monitoring",
+              "clinicalPurposes": 16,
+              "academicPurposes": 15,
+              "econPurposes": 6,
+              "totalUniqueExperts": 24,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Vital signs (BP, HR, temperature, SAO2)",
+              "clinicalPurposes": 7,
+              "academicPurposes": 7,
+              "econPurposes": 2,
+              "totalUniqueExperts": 11,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Assessment of distress or physical discomfort",
+              "clinicalPurposes": 5,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 5,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Timecourse of treatment (time to onset, peak, and return)",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 2,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "In-session movement",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Reality testing/orientation assessment",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Nutrition and bathroom needs",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Communication ability",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Acute safety or tolerability interventions",
+              "clinicalPurposes": 12,
+              "academicPurposes": 3,
+              "econPurposes": 7,
+              "totalUniqueExperts": 17,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Use of touch: type, intention, participant acceptance",
+              "clinicalPurposes": 4,
+              "academicPurposes": 1,
+              "econPurposes": 2,
+              "totalUniqueExperts": 5,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Rescue medications (indication, type, dose, timing)",
+              "clinicalPurposes": 4,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 6,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Physical restraints (indication, type, duration)",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Involvement of police/emergency services",
+              "clinicalPurposes": 3,
+              "academicPurposes": 1,
+              "econPurposes": 3,
+              "totalUniqueExperts": 7,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Standardized adverse event checks prior to discharge",
+              "clinicalPurposes": 5,
+              "academicPurposes": 4,
+              "econPurposes": 0,
+              "totalUniqueExperts": 7,
+              "classification": "Clinical + Academic"
+            }
+          ]
+        },
+        {
+          "name": "ADVERSE EVENTS & HARMS",
+          "items": [
+            {
+              "name": "ADVERSE EVENTS & HARMS",
+              "clinicalPurposes": 49,
+              "academicPurposes": 37,
+              "econPurposes": 27,
+              "totalUniqueExperts": 62,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Nature and severity of event",
+              "clinicalPurposes": 10,
+              "academicPurposes": 4,
+              "econPurposes": 5,
+              "totalUniqueExperts": 16,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Timing of occurrence and evolution",
+              "clinicalPurposes": 4,
+              "academicPurposes": 3,
+              "econPurposes": 1,
+              "totalUniqueExperts": 7,
+              "classification": "Clinical"
+            },
+            {
+              "name": "If adverse event led to drop-out",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Acute adverse events during dosing",
+              "clinicalPurposes": 27,
+              "academicPurposes": 19,
+              "econPurposes": 10,
+              "totalUniqueExperts": 36,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Acute psychiatric/psychological adverse events",
+              "clinicalPurposes": 17,
+              "academicPurposes": 11,
+              "econPurposes": 5,
+              "totalUniqueExperts": 24,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Acute suicidality or self-harm",
+              "clinicalPurposes": 8,
+              "academicPurposes": 6,
+              "econPurposes": 3,
+              "totalUniqueExperts": 12,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Acute distress",
+              "clinicalPurposes": 5,
+              "academicPurposes": 2,
+              "econPurposes": 1,
+              "totalUniqueExperts": 8,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Acute dissociation",
+              "clinicalPurposes": 3,
+              "academicPurposes": 4,
+              "econPurposes": 0,
+              "totalUniqueExperts": 6,
+              "classification": "Academic"
+            },
+            {
+              "name": "Acute paranoia or delusional thoughts",
+              "clinicalPurposes": 3,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Acute spiritual adversity",
+              "clinicalPurposes": 2,
+              "academicPurposes": 3,
+              "econPurposes": 0,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Acute aggressivity or violence",
+              "clinicalPurposes": 3,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Acute panic",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Acute physical/neurological adverse events",
+              "clinicalPurposes": 7,
+              "academicPurposes": 3,
+              "econPurposes": 4,
+              "totalUniqueExperts": 11,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Acute nausea/vomiting",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Acute pain/somatic distress",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Acute motor impairment",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Acute unexpected visual disturbances",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Acute dizziness/lightheadedness",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Falls",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Loss of consciousness",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Seizure",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-acute adverse events (within several days of dose)",
+              "clinicalPurposes": 8,
+              "academicPurposes": 5,
+              "econPurposes": 5,
+              "totalUniqueExperts": 13,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Post-acute suicidality or self-harm",
+              "clinicalPurposes": 2,
+              "academicPurposes": 4,
+              "econPurposes": 3,
+              "totalUniqueExperts": 5,
+              "classification": "Academic"
+            },
+            {
+              "name": "Post-acute sleep disturbances",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-acute mood disturbances",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-acute flashbacks or perceptual disturbances",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-acute cognitive impacts",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-acute somatic symptoms",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-acute derealization/depersonalization",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-acute agitation",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-acute manic symptoms",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-acute cardiovascular symptoms",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-acute spiritual harms",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Short-term adverse events (within several weeks of dose)",
+              "clinicalPurposes": 8,
+              "academicPurposes": 5,
+              "econPurposes": 4,
+              "totalUniqueExperts": 11,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Short-term onset of suicidality or self-harm",
+              "clinicalPurposes": 4,
+              "academicPurposes": 2,
+              "econPurposes": 3,
+              "totalUniqueExperts": 6,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Short-term onset of manic symptoms",
+              "clinicalPurposes": 1,
+              "academicPurposes": 2,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Short-term onset of psychotic symptoms",
+              "clinicalPurposes": 2,
+              "academicPurposes": 2,
+              "econPurposes": 1,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Short-term onset of derealization/depersonalization",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Short-term onset of spiritual harms",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Medium- and long-term adverse events (more than one month after dose)",
+              "clinicalPurposes": 10,
+              "academicPurposes": 7,
+              "econPurposes": 6,
+              "totalUniqueExperts": 16,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Persistent psychological harms",
+              "clinicalPurposes": 1,
+              "academicPurposes": 2,
+              "econPurposes": 1,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Persistent physical harms",
+              "clinicalPurposes": 1,
+              "academicPurposes": 2,
+              "econPurposes": 2,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Hallucinogen persisting perception disorder (HPPD)",
+              "clinicalPurposes": 3,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Delayed suicidality or self-harm",
+              "clinicalPurposes": 2,
+              "academicPurposes": 2,
+              "econPurposes": 1,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Persistent spiritual harms",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Trauma symptoms related to psychedelic experience",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Disability resulting from persistent treatment harms",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PARTICIPANT-REPORTED EXPERIENCES",
+      "subcategories": [
+        {
+          "name": "EXPERIENCE OF TREATMENT & FACILITATORS",
+          "items": [
+            {
+              "name": "EXPERIENCE OF TREATMENT & FACILITATORS",
+              "clinicalPurposes": 17,
+              "academicPurposes": 10,
+              "econPurposes": 11,
+              "totalUniqueExperts": 28,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Therapeutic/working alliance",
+              "clinicalPurposes": 11,
+              "academicPurposes": 3,
+              "econPurposes": 2,
+              "totalUniqueExperts": 12,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Feelings of safety and respect",
+              "clinicalPurposes": 5,
+              "academicPurposes": 2,
+              "econPurposes": 1,
+              "totalUniqueExperts": 7,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Accessibility of the treatment",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 5,
+              "totalUniqueExperts": 6,
+              "classification": "Economic"
+            },
+            {
+              "name": "Boundary violations & ethical concerns",
+              "clinicalPurposes": 5,
+              "academicPurposes": 4,
+              "econPurposes": 1,
+              "totalUniqueExperts": 10,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Adequacy of resources and follow-up support",
+              "clinicalPurposes": 4,
+              "academicPurposes": 2,
+              "econPurposes": 3,
+              "totalUniqueExperts": 7,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Cultural safety & cultural resonance",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Overall group cohesion (for groups)",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Adequate feelings of agency and autonomy",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Evaluation of practitioner's biases",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "ACUTE PSYCHEDELIC EXPERIENCE",
+          "items": [
+            {
+              "name": "ACUTE PSYCHEDELIC EXPERIENCE",
+              "clinicalPurposes": 21,
+              "academicPurposes": 20,
+              "econPurposes": 7,
+              "totalUniqueExperts": 33,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Qualitative description of experience",
+              "clinicalPurposes": 9,
+              "academicPurposes": 3,
+              "econPurposes": 3,
+              "totalUniqueExperts": 11,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Content discussed during non-drug sessions",
+              "clinicalPurposes": 5,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 5,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Content discussed during dosing session",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Extraordinary/spiritual/mystical content",
+              "clinicalPurposes": 9,
+              "academicPurposes": 10,
+              "econPurposes": 0,
+              "totalUniqueExperts": 16,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Self-transcendence",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Awe",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Ego dissolution",
+              "clinicalPurposes": 0,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Multiplicity (parts)",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Challenging experiences",
+              "clinicalPurposes": 6,
+              "academicPurposes": 11,
+              "econPurposes": 0,
+              "totalUniqueExperts": 14,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Emotional breakthrough",
+              "clinicalPurposes": 4,
+              "academicPurposes": 3,
+              "econPurposes": 0,
+              "totalUniqueExperts": 6,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Intensity rating",
+              "clinicalPurposes": 3,
+              "academicPurposes": 5,
+              "econPurposes": 1,
+              "totalUniqueExperts": 7,
+              "classification": "Academic"
+            },
+            {
+              "name": "Emotional valence",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Facilitator’s process observations",
+              "clinicalPurposes": 4,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 4,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Observed moments of rupture/repair",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Observed relational dynamics",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Insightfulness",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Reliving of past",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Boredom",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Communitas (for groups)",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Synesthesia",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Appraisal of set and setting",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OUTCOMES",
+      "subcategories": [
+        {
+          "name": "MENTAL HEALTH & WELL-BEING",
+          "items": [
+            {
+              "name": "MENTAL HEALTH & WELL-BEING",
+              "clinicalPurposes": 57,
+              "academicPurposes": 53,
+              "econPurposes": 44,
+              "totalUniqueExperts": 72,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Symptomatic changes",
+              "clinicalPurposes": 53,
+              "academicPurposes": 48,
+              "econPurposes": 36,
+              "totalUniqueExperts": 69,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Primary outcome",
+              "clinicalPurposes": 41,
+              "academicPurposes": 31,
+              "econPurposes": 27,
+              "totalUniqueExperts": 54,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Secondary outcomes",
+              "clinicalPurposes": 2,
+              "academicPurposes": 6,
+              "econPurposes": 0,
+              "totalUniqueExperts": 7,
+              "classification": "Academic"
+            },
+            {
+              "name": "Specific symptoms/diagnoses (regardless of 1°/2° diagnoses)",
+              "clinicalPurposes": 17,
+              "academicPurposes": 17,
+              "econPurposes": 6,
+              "totalUniqueExperts": 29,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Major depression",
+              "clinicalPurposes": 13,
+              "academicPurposes": 13,
+              "econPurposes": 5,
+              "totalUniqueExperts": 21,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Generalized anxiety",
+              "clinicalPurposes": 9,
+              "academicPurposes": 9,
+              "econPurposes": 2,
+              "totalUniqueExperts": 13,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Pain symptoms",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Quality of life",
+              "clinicalPurposes": 15,
+              "academicPurposes": 16,
+              "econPurposes": 11,
+              "totalUniqueExperts": 27,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Mental wellbeing",
+              "clinicalPurposes": 12,
+              "academicPurposes": 7,
+              "econPurposes": 3,
+              "totalUniqueExperts": 15,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Psychological / cognitive flexibility",
+              "clinicalPurposes": 3,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 5,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Spirituality",
+              "clinicalPurposes": 2,
+              "academicPurposes": 3,
+              "econPurposes": 0,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Self-representation & identity",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Sense of belonging",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Personal values",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Psychological insights",
+              "clinicalPurposes": 3,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Worldview",
+              "clinicalPurposes": 1,
+              "academicPurposes": 2,
+              "econPurposes": 2,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Ecological/nature views",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Connectedness",
+              "clinicalPurposes": 3,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Connection to self",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Connection to others",
+              "clinicalPurposes": 2,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Sense of purpose",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Self-compassion",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Emotional regulation",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Experiential avoidance",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Mindfulness",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Social problem-solving",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Resilience",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Demoralization",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Emotional blunting/flattening",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Decentering",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Death anxiety",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Relational boundaries",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Sense of personal achievement",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Post-traumatic growth",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Defense mechanisms",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Alexithymia",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Theory of mind/perspective-taking assessment",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "PSYCHOSOCIAL FUNCTIONING",
+          "items": [
+            {
+              "name": "PSYCHOSOCIAL FUNCTIONING",
+              "clinicalPurposes": 19,
+              "academicPurposes": 10,
+              "econPurposes": 17,
+              "totalUniqueExperts": 34,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "General functioning (including ADLs, IADLs)",
+              "clinicalPurposes": 13,
+              "academicPurposes": 6,
+              "econPurposes": 2,
+              "totalUniqueExperts": 17,
+              "classification": "Clinical + Academic"
+            },
+            {
+              "name": "Social functioning",
+              "clinicalPurposes": 2,
+              "academicPurposes": 2,
+              "econPurposes": 3,
+              "totalUniqueExperts": 7,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Changes in employment/disability status",
+              "clinicalPurposes": 5,
+              "academicPurposes": 2,
+              "econPurposes": 10,
+              "totalUniqueExperts": 16,
+              "classification": "Clinical + Economic"
+            },
+            {
+              "name": "Occupational functioning/productivity",
+              "clinicalPurposes": 5,
+              "academicPurposes": 1,
+              "econPurposes": 9,
+              "totalUniqueExperts": 14,
+              "classification": "Clinical + Economic"
+            },
+            {
+              "name": "Days worked / absences",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Disability claims",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 2,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Criminal justice-related impacts",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Significant life transitions",
+              "clinicalPurposes": 2,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Career change",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Moving",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Changes in relationship status (marriage, divorce)",
+              "clinicalPurposes": 2,
+              "academicPurposes": 2,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Lifestyle & health behavior changes",
+              "clinicalPurposes": 10,
+              "academicPurposes": 4,
+              "econPurposes": 3,
+              "totalUniqueExperts": 16,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Changes in social behaviours & community participation",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 2,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Changes in dietary habits",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 3,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Changes in sleep habits",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Changes in physical activity habits",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Changes in substance use",
+              "clinicalPurposes": 7,
+              "academicPurposes": 3,
+              "econPurposes": 1,
+              "totalUniqueExperts": 10,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Abuse, dependence, relapse",
+              "clinicalPurposes": 2,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Quality-Adjusted Life Years (QALY)",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 4,
+              "totalUniqueExperts": 4,
+              "classification": "Economic"
+            }
+          ]
+        },
+        {
+          "name": "HEALTHCARE UTILIZATION",
+          "items": [
+            {
+              "name": "HEALTHCARE UTILIZATION",
+              "clinicalPurposes": 7,
+              "academicPurposes": 10,
+              "econPurposes": 31,
+              "totalUniqueExperts": 35,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Hospitalization/discharge",
+              "clinicalPurposes": 2,
+              "academicPurposes": 2,
+              "econPurposes": 8,
+              "totalUniqueExperts": 12,
+              "classification": "Economic"
+            },
+            {
+              "name": "Changes in medications (antidepressants, anxiolytics, opiates, etc.)",
+              "clinicalPurposes": 1,
+              "academicPurposes": 3,
+              "econPurposes": 5,
+              "totalUniqueExperts": 7,
+              "classification": "Economic"
+            },
+            {
+              "name": "New healthcare referrals",
+              "clinicalPurposes": 1,
+              "academicPurposes": 2,
+              "econPurposes": 7,
+              "totalUniqueExperts": 8,
+              "classification": "Economic"
+            },
+            {
+              "name": "Other treatments initiated",
+              "clinicalPurposes": 2,
+              "academicPurposes": 4,
+              "econPurposes": 9,
+              "totalUniqueExperts": 13,
+              "classification": "Academic + Economic"
+            },
+            {
+              "name": "Patterns of recurrence/relapse or repeat treatment requests",
+              "clinicalPurposes": 1,
+              "academicPurposes": 5,
+              "econPurposes": 6,
+              "totalUniqueExperts": 9,
+              "classification": "Academic + Economic"
+            },
+            {
+              "name": "Boost/maintenance doses and psychedelic-related further interventions",
+              "clinicalPurposes": 1,
+              "academicPurposes": 3,
+              "econPurposes": 5,
+              "totalUniqueExperts": 5,
+              "classification": "Economic"
+            },
+            {
+              "name": "Overall costs of medical care",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 7,
+              "totalUniqueExperts": 7,
+              "classification": "Economic"
+            }
+          ]
+        },
+        {
+          "name": "GLOBAL TREATMENT APPRAISAL",
+          "items": [
+            {
+              "name": "GLOBAL TREATMENT APPRAISAL",
+              "clinicalPurposes": 8,
+              "academicPurposes": 3,
+              "econPurposes": 4,
+              "totalUniqueExperts": 10,
+              "classification": "All Purposes"
+            },
+            {
+              "name": "Perceived benefits, harms, and costs",
+              "clinicalPurposes": 5,
+              "academicPurposes": 2,
+              "econPurposes": 3,
+              "totalUniqueExperts": 7,
+              "classification": "Clinical"
+            },
+            {
+              "name": "Feedback on treatment and its components",
+              "clinicalPurposes": 3,
+              "academicPurposes": 1,
+              "econPurposes": 2,
+              "totalUniqueExperts": 4,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Willingness to recommend the treatment",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Attribution of changes to psychedelic experience(s)",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Perceived treatment mechanisms",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 1,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Retrospective evaluation of adequacy of information/consent",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 1,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            }
+          ]
+        },
+        {
+          "name": "OBSERVER-REPORTED OUTCOMES",
+          "items": [
+            {
+              "name": "OBSERVER-REPORTED OUTCOMES",
+              "clinicalPurposes": 1,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 2,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Treatment team ratings of effects & changes",
+              "clinicalPurposes": 1,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "External clinician ratings of effects & changes",
+              "clinicalPurposes": 0,
+              "academicPurposes": 1,
+              "econPurposes": 0,
+              "totalUniqueExperts": 1,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Caregiver ratings of effects & changes",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            },
+            {
+              "name": "Peers, family, and loved ones' ratings of effects & changes",
+              "clinicalPurposes": 0,
+              "academicPurposes": 0,
+              "econPurposes": 0,
+              "totalUniqueExperts": 0,
+              "classification": "Supplementary"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

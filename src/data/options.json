@@ -1,0 +1,51 @@
+{
+  "questions": [
+    {
+      "id": "budget",
+      "label": "Budget",
+      "options": [
+        { "value": "low", "label": "Budget-friendly" },
+        { "value": "mid", "label": "Balanced" },
+        { "value": "high", "label": "Premium" }
+      ]
+    },
+    {
+      "id": "goal",
+      "label": "Primary goal",
+      "options": [
+        { "value": "comfort", "label": "Stay comfortable" },
+        { "value": "learning", "label": "Learn quickly" },
+        { "value": "style", "label": "Make a statement" }
+      ]
+    },
+    {
+      "id": "occasion",
+      "label": "Best use",
+      "options": [
+        { "value": "daily", "label": "Everyday use" },
+        { "value": "work", "label": "Work or meetings" },
+        { "value": "weekend", "label": "Weekend plans" }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "cozy",
+      "title": "Cozy Classic",
+      "description": "A simple, dependable choice for everyday comfort and easy styling.",
+      "match": { "budget": "low", "goal": "comfort", "occasion": "daily" }
+    },
+    {
+      "id": "smart",
+      "title": "Smart Choice",
+      "description": "A polished option that balances value, versatility, and a professional look.",
+      "match": { "budget": "mid", "goal": "learning", "occasion": "work" }
+    },
+    {
+      "id": "express",
+      "title": "Bold Express",
+      "description": "A standout pick for anyone who wants a stronger look and a memorable impression.",
+      "match": { "budget": "high", "goal": "style", "occasion": "weekend" }
+    }
+  ]
+}

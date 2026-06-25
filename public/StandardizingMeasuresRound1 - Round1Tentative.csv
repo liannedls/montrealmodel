@@ -1,0 +1,427 @@
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,      Colour scheme: (red to white to green) reflecting numbers of Core ratings,,,,
+,,,Number of Experts Suggesting an Item as a Core Outcome,,,,
+Preliminary Category,Subcategory,Preliminary Items and Subcategories (Underlined),Clinical Purposes,Academic Purposes,Econ. Purposes,Total Unique Experts Suggesting The Item,Tentative Core Classification
+INTERVENTION CHARACTERISTICS,TARGET POPULATION,TARGET POPULATION,16,12,14,28,All Purposes
+INTERVENTION CHARACTERISTICS,TARGET POPULATION,Primary indication,6,4,10,14,All Purposes
+INTERVENTION CHARACTERISTICS,TARGET POPULATION,Inclusion & exclusion criteria,10,9,4,17,All Purposes
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,PHARMACOLOGICAL INTERVENTION,25,32,23,48,All Purposes
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,Drug details ,22,29,17,39,All Purposes
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,                    Dose ,22,27,13,36,All Purposes
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,                    Drug formulation & batch number ,12,17,15,26,All Purposes
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,                    Route of administration  ,16,16,7,22,All Purposes
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,"                    Drug testing process and results, if conducted",2,1,3,4,Supplementary
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,Number of doses ,6,9,8,18,All Purposes
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,Frequency of dosing ,8,10,8,20,All Purposes
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,Co-administered substances ,2,1,1,4,Supplementary
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,Drug wash-outs ,1,2,0,3,Supplementary
+INTERVENTION CHARACTERISTICS,PHARMACOLOGICAL INTERVENTION,Food and fluid intake timing relative to dosing,1,0,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,PSYCHOSOCIAL INTERVENTION,38,31,27,51,All Purposes
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,Non-drug treatment protocol ,35,28,25,50,All Purposes
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Type of psychological support provided ,18,15,6,27,All Purposes
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Planned number of non-drug treatment/support sessions,16,13,12,26,All Purposes
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Total hours of psychotherapy/support,6,4,3,12,All Purposes
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Group or individual treatment model,3,2,4,8,Supplementary
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Educational resources offered,5,1,4,7,Clinical
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Psychological care manual used,3,5,0,7,Academic
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Spiritual care provided,1,0,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Virtual and/or in-person format,1,1,1,3,Supplementary
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Consistency of facilitators across treatment course,1,0,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,Cofacilitation,5,4,5,10,All Purposes
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Client-to-facilitator ratio,4,3,4,8,Supplementary
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Roles of cofacilitators,2,1,1,3,Supplementary
+INTERVENTION CHARACTERISTICS,PSYCHOSOCIAL INTERVENTION,                    Diversity of facilitators present ,0,0,1,1,Supplementary
+INTERVENTION CHARACTERISTICS,RISK MANAGEMENT AND SAFETY,RISK MANAGEMENT AND SAFETY,16,18,4,28,All Purposes
+INTERVENTION CHARACTERISTICS,RISK MANAGEMENT AND SAFETY,Informed consent process,7,14,3,20,All Purposes
+INTERVENTION CHARACTERISTICS,RISK MANAGEMENT AND SAFETY,Availability of post-psychedelic care ,6,0,1,6,Clinical
+INTERVENTION CHARACTERISTICS,RISK MANAGEMENT AND SAFETY,Physical touch protocol,3,2,1,4,Supplementary
+INTERVENTION CHARACTERISTICS,RISK MANAGEMENT AND SAFETY,Planned emergency protocol ,3,3,0,6,Supplementary
+INTERVENTION CHARACTERISTICS,RISK MANAGEMENT AND SAFETY,Ethical violation reporting,1,3,1,5,Supplementary
+INTERVENTION CHARACTERISTICS,FIDELITY AND QUALITY ASSURANCE,FIDELITY AND QUALITY ASSURANCE,14,9,4,20,All Purposes
+INTERVENTION CHARACTERISTICS,FIDELITY AND QUALITY ASSURANCE,Session-level fidelity rating ,11,6,2,13,Clinical + Academic
+INTERVENTION CHARACTERISTICS,FIDELITY AND QUALITY ASSURANCE,                    Participant rating of treatment fidelity,1,0,1,2,Supplementary
+INTERVENTION CHARACTERISTICS,FIDELITY AND QUALITY ASSURANCE,Evidence of adherence to specific regulatory requirements,2,2,3,6,Supplementary
+INTERVENTION CHARACTERISTICS,FIDELITY AND QUALITY ASSURANCE,Risk of bias assessment ,1,1,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,RESEARCH METHODOLOGY,3,32,3,33,All Purposes
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,Study design,1,19,2,20,Academic
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,                    Planned sample size,0,2,1,3,Supplementary
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,                    Power calculations,0,3,0,3,Supplementary
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,                    Blinding procedure ,1,12,0,12,Academic
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,"                    Comparator intervention details (dose, type, schedule) ",1,9,1,10,Academic
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,Blind integrity,0,20,1,21,Academic
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,Transparency in data methods and publishing ,2,5,0,7,Academic
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,Pre-registration of hypotheses and analysis plan ,1,7,0,8,Academic
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,                    Procedures for missing data ,0,1,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,Ethics board review ,0,5,0,5,Academic
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,Data storage & availability ,1,3,0,3,Supplementary
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,Placebo response characterization ,0,1,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,RESEARCH METHODOLOGY,Research funding source(s),0,1,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,HEALTHCARE DELIVERY,5,2,34,35,Clinical + Economic
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,"Cost breakdown (drugs, staffing, facilities, overhead)",1,1,28,28,Economic
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,                    Cost to participant,0,0,4,4,Economic
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,                    Cost of therapy to insurer  ,0,0,3,3,Supplementary
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,"Payment (public payer, insurance coverage, self-pay, in or out of network)",0,0,12,12,Economic
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,"                    Insurance coverage applications, approvals, and rejections",0,0,5,5,Economic
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,Staffing numbers and organization,2,0,6,7,Economic
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,Care delivery barriers and challenges,0,1,4,5,Economic
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,Typical waitlist times,0,0,6,6,Economic
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,"Coordination with external providers, peer supports, and social services",2,0,2,3,Supplementary
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,Referral pathway ,0,0,5,5,Economic
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,Description of business model (if for-profit) ,0,0,2,2,Supplementary
+INTERVENTION CHARACTERISTICS,HEALTHCARE DELIVERY,Facilitator salary and other compensation,0,0,5,5,Economic
+INTERVENTION CHARACTERISTICS,THERAPEUTIC ENVIRONMENT,THERAPEUTIC ENVIRONMENT,22,22,19,41,All Purposes
+INTERVENTION CHARACTERISTICS,THERAPEUTIC ENVIRONMENT,Music use,3,6,1,9,Academic
+INTERVENTION CHARACTERISTICS,THERAPEUTIC ENVIRONMENT,Site location ,4,2,8,13,Clinical + Economic
+INTERVENTION CHARACTERISTICS,THERAPEUTIC ENVIRONMENT,"                    Academic, community, private clinic, inpatient/outpatient",3,2,6,10,Economic
+INTERVENTION CHARACTERISTICS,THERAPEUTIC ENVIRONMENT,                    Indoors or outdoors,1,1,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,THERAPEUTIC ENVIRONMENT,Dosing room description ,0,2,0,2,Supplementary
+INTERVENTION CHARACTERISTICS,THERAPEUTIC ENVIRONMENT,                    Lighting   ,0,1,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,THERAPEUTIC ENVIRONMENT,                    Art & decorations,0,0,0,0,Supplementary
+INTERVENTION CHARACTERISTICS,THERAPEUTIC ENVIRONMENT,"Sensory modulation beyond eyeshades (aromatherapy, weighted blankets)",1,1,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,THERAPEUTIC ENVIRONMENT,Eyeshade use,0,1,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,FACILITATOR CHARACTERISTICS,FACILITATOR CHARACTERISTICS,22,21,16,35,All Purposes
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,Facilitator demographics ,5,3,7,9,All Purposes
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,                    Age  ,0,1,1,2,Supplementary
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,                    Sex/gender  ,0,1,2,2,Supplementary
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,                    Race/ethnicity  ,0,1,3,3,Supplementary
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,                    Socioeconomic status   ,0,1,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,                    Level of education   ,1,1,1,2,Supplementary
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,                    Languages spoken   ,0,0,2,2,Supplementary
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,Facilitator's expertise,19,17,15,33,All Purposes
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,"                    Facilitator type (clinician, researcher, etc.)",2,3,4,7,Economic
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,                    Facilitator's psychotheraeutic orientation and training,7,9,3,12,All Purposes
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,                    Years of practice (psychedelic & non-psychedelic),1,1,1,3,Supplementary
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,                    Personal history of psychedelic use,2,3,2,5,Supplementary
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,                    Training & competency in therapeutic use of music,0,0,0,0,Supplementary
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,"                    Certifications, credentials, and licenses",15,6,9,21,All Purposes
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,Facilitator training program for the specific intervention,11,11,5,18,All Purposes
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,"                    Ongoing training and supervision (format, frequency)",5,1,2,6,Clinical
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,Facilitator's potential biases ,0,1,0,1,Supplementary
+INTERVENTION CHARACTERISTICS,PROVIDER CHARACTERISTICS,Facilitator's treatment expectations,0,2,0,2,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,26,42,39,64,All Purposes
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Age  ,9,18,13,27,All Purposes
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Sex  ,4,7,7,13,All Purposes
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Gender,6,14,10,20,All Purposes
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Sexual orientation  ,2,3,4,6,Economic
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Race/ethnicity,7,15,12,26,All Purposes
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Language(s),0,1,2,3,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Education  ,4,9,8,15,All Purposes
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Marital status ,1,1,1,2,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,State-level location  ,0,1,3,4,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Zip code  ,0,0,3,3,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Socioeconomic status (income and debts) ,5,9,18,26,All Purposes
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Employment or disability status ,2,3,5,8,Economic
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Health insurance status and type  ,0,2,9,11,Economic
+PARTICIPANT CHARACTERISTICS,SOCIODEMOGRAPHIC CHARACTERISTICS,Veteran status ,0,1,0,1,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,SOCIAL DETERMINANTS,7,4,8,12,All Purposes
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,Current stressors,1,0,0,1,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,Housing situation & stabilty,2,1,2,3,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,Food security,1,0,0,1,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,Specific accessibility and support needs,0,0,3,3,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,                    Caregiving responsibilities,0,0,0,0,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,Availability of social support,6,2,2,8,Clinical
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,                    Important members of social network ,0,1,0,1,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,                    Participant's social network's awareness of their treatment and openness to it,0,0,1,1,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,"                    Pragmatic support available from social network (transportation, accompaniment)",3,0,1,4,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,Participant's existing care access,3,0,3,5,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,                    Primary care access ,0,0,2,2,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,"                    Psychological care access (e.g., a current therapist)",2,0,0,2,Supplementary
+PARTICIPANT CHARACTERISTICS,SOCIAL DETERMINANTS,                    Access to reliable health education ,0,0,1,1,Supplementary
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,HEALTH BEHAVIOURS & SUBSTANCE USE,21,27,10,39,All Purposes
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,Current substance use ,12,7,1,17,Clinical + Academic
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,"                    Current use of alcohol, cannabis, opioids, tobacco, other substances ",5,2,0,7,Clinical
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,Past substance use ,12,23,8,29,All Purposes
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,"                    Past psychedelic use (substance, frequency, context, experience, adverse reactions)",10,21,7,26,All Purposes
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,"                    Past use of alcohol, cannabis, opioids, tobacco, other substances",0,2,0,2,Supplementary
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,Relationship to substances ,1,2,0,3,Supplementary
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,Lifestyle ,3,2,2,5,Supplementary
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,                    Diet quality & dietary habits,1,1,1,3,Supplementary
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,                    Sleep quality & habits,1,1,1,3,Supplementary
+PARTICIPANT CHARACTERISTICS,HEALTH BEHAVIOURS & SUBSTANCE USE,                    Exercise & physical activity habits,0,1,0,1,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,PSYCHOSOCIAL HISTORY,10,7,5,17,All Purposes
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,History of trauma and adverse childhood experiences,5,5,1,9,Clinical + Academic
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,Spiritual background and religious beliefs,0,1,1,2,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,Cultural background ,1,0,1,2,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,                    Health literacy and beliefs   ,0,0,0,0,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,Personality ,1,1,1,3,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,                    Openness ,1,0,0,1,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,                    Trait absorption ,1,0,0,1,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,Attachment style ,1,0,0,1,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,Relationship history ,2,0,0,2,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,Judicial history,0,0,0,0,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,Suggestibility & vulnerability to undue influence,1,1,0,2,Supplementary
+PARTICIPANT CHARACTERISTICS,PSYCHOSOCIAL HISTORY,Developmental history  ,0,1,0,1,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC EVALUATION,PSYCHIATRIC EVALUATION,46,41,29,61,All Purposes
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,Psychiatric history,44,34,23,56,All Purposes
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Psychiatric diagnostic codes,21,18,17,32,All Purposes
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Psychiatric illness(es) severity,6,5,3,11,All Purposes
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Duration of psychiatric illness(es),1,3,0,3,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Current/past history of specific psychiatric disorders,20,15,7,30,All Purposes
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Psychotic disorder ,10,5,2,13,Clinical + Academic
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Anxiety disorder,6,5,1,9,Clinical + Academic
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Depressive disorders,7,5,1,10,Clinical + Academic
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Post-traumatic stress disorder,2,2,0,3,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Bipolar disorder,6,3,2,8,Clinical
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Substance use disorders ,4,4,2,9,Clinical + Academic
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Personality disorder ,3,1,1,3,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Obsessive compulsive disorder ,1,0,0,1,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Current/past history of specific psychiatric symptoms,11,6,3,16,All Purposes
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Panic,1,0,0,1,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Paranoia ,1,1,0,1,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Mania or hypomania,3,1,1,5,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Suicidality/self-harm,8,4,2,12,Clinical + Academic
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Dissociation,1,1,0,1,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,Psychiatric treatments,26,26,15,43,All Purposes
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Past psychiatric treatments,8,11,8,21,All Purposes
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Current psychiatric medications ,22,19,9,34,All Purposes
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        SSRIs/SNRIs ,4,3,0,6,Clinical
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        MAOIs ,2,1,0,3,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        QT-prolonging medications ,2,0,0,2,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Antipsychotics ,0,1,0,1,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Benzodiazepines ,0,2,0,2,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Stimulants ,0,1,0,1,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                                        Mood stabilizers,0,1,0,1,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Perceptions of current/past psychiatric treatments,3,5,2,7,Academic
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,Family psychiatric history,8,4,4,10,All Purposes
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Family history of suicidality,1,0,0,1,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Family history of psychosis,4,1,2,6,Clinical
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Family history of bipolarity,2,1,1,4,Supplementary
+BASELINE ASSESSMENT,PSYCHIATRIC HISTORY,                    Family history of substance abuse,2,0,1,2,Supplementary
+BASELINE ASSESSMENT,MEDICAL EVALUATION,MEDICAL EVALUATION,34,31,14,47,All Purposes
+BASELINE ASSESSMENT,MEDICAL HISTORY,Weight ,2,1,0,2,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,Menstrual cycle phase ,1,1,0,2,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,Pregnancy/breastfeeding status ,3,2,1,3,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,Screening laboratory investigations,3,3,0,5,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,                    Liver function tests,1,0,0,1,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,                    Renal function,1,0,0,1,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,                    Urine testing,0,1,0,1,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,Medical history,27,21,9,37,All Purposes
+BASELINE ASSESSMENT,MEDICAL HISTORY,                    Medical diagnostic codes,5,5,4,9,All Purposes
+BASELINE ASSESSMENT,MEDICAL HISTORY,                    Medical illness(es) severity,0,0,0,0,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,                    Current/past history of specific medical conditions,11,7,3,15,All Purposes
+BASELINE ASSESSMENT,MEDICAL HISTORY,                                        Seizure disorders ,2,0,0,2,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,                                        Uncontrolled hypertension ,1,2,0,2,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,                                        Cardiovascular disease ,8,4,1,10,Clinical + Academic
+BASELINE ASSESSMENT,MEDICAL HISTORY,                                        Brain injury screening ,2,1,0,2,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,                                        Allergies ,2,0,2,4,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,Medical treatments,21,19,10,33,All Purposes
+BASELINE ASSESSMENT,MEDICAL HISTORY,                    Non-psychiatric medications,20,17,7,29,All Purposes
+BASELINE ASSESSMENT,MEDICAL HISTORY,                    Supplements and wellness aids ,4,2,2,4,Clinical
+BASELINE ASSESSMENT,MEDICAL HISTORY,Family medical history,2,1,3,4,Supplementary
+BASELINE ASSESSMENT,MEDICAL HISTORY,                    Family cardiac history,0,0,1,1,Supplementary
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,INDIVIDUALIZED RISK-BENEFIT EVALUATION,24,11,8,29,All Purposes
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,Overall risk evaluation ,22,10,7,28,All Purposes
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,                    Psychiatric adverse event risk,13,7,2,18,Clinical + Academic
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,                                        Risk of suicidality/self-harm,11,4,1,15,Clinical + Academic
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,                                        Violence risk,1,0,0,1,Supplementary
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,                    Substance abuse/addiction risks,7,1,2,8,Clinical
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,                    Medical adverse event risk,2,1,0,3,Supplementary
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,                    Drug interaction risk,2,2,1,4,Supplementary
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,Overall suitability assessment ,1,1,1,2,Supplementary
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,                    Foreseen needs for additional support ,1,0,0,1,Supplementary
+BASELINE ASSESSMENT,INDIVIDUALIZED RISK-BENEFIT EVALUATION,Participant capacity for consent & communication,2,1,0,3,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,PARTICIPANT MINDSET,21,26,12,42,All Purposes
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,Expectancy and credibility,13,20,2,27,Clinical + Academic
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,Reason(s) for seeking psychedelic therapy,1,3,3,5,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,Dose intentions,5,3,2,8,Clinical
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,Pre-dose readiness ,6,1,1,7,Clinical
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,                    Feelings of preparedness  ,1,0,0,1,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,                    Tolerance of uncertainty,0,0,0,0,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,                    Readiness to surrender,1,0,0,1,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,"                    Trust in self, in body, and in others",1,0,0,1,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,Preferences for treatment  ,2,1,3,6,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,Goals for treatment ,2,1,0,3,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,Knowledge and views of psychedelic therapy,1,3,1,5,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,                    Perceived mechanisms of change   ,0,1,0,1,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,                    Feelings of stigma,0,0,1,1,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,                    Exposure to psychedelic media,1,1,0,2,Supplementary
+BASELINE ASSESSMENT,PARTICIPANT MINDSET,Hopes and vision for the future,0,0,0,0,Supplementary
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,RETENTION & COMPLIANCE,22,23,14,39,All Purposes
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,"PRISMA-style flow of referrals, screenings, treatments, dropouts",7,14,8,21,All Purposes
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,                    Reasons for drop-outs,0,7,3,8,Academic
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,                    Follow up on drop-outs,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,"Visit dates, times, and durations",7,5,7,13,All Purposes
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,Adherence to protocol ,11,11,1,18,Clinical + Academic
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,                    Visit attendance,2,2,0,4,Supplementary
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,                    Medication washout period compliance,0,1,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,                    Protocol deviations (major or minor; unblinding),5,8,0,11,Clinical + Academic
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,Participant's preparation and integration activities,1,1,0,2,Supplementary
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,Ability to contextualize psychedelic experience,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,Post-dosing avoidance,0,1,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,RETENTION & COMPLIANCE,Evaluation of participant engagement,3,1,0,3,Supplementary
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,DOSING SAFETY,25,21,13,37,All Purposes
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,Dosing session monitoring ,16,15,6,24,All Purposes
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,"                    Vital signs (BP, HR, temperature, SAO2)",7,7,2,11,Clinical + Academic
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,                    Assessment of distress or physical discomfort,5,1,1,5,Clinical
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,"                    Timecourse of treatment (time to onset, peak, and return)",1,1,2,3,Supplementary
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,                    In-session movement ,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,                    Reality testing/orientation assessment ,2,0,0,2,Supplementary
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,                    Nutrition and bathroom needs,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,                    Communication ability ,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,Acute safety or tolerability interventions,12,3,7,17,All Purposes
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,"                    Use of touch: type, intention, participant acceptance",4,1,2,5,Clinical
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,"                    Rescue medications (indication, type, dose, timing)",4,1,1,6,Clinical
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,"                    Physical restraints (indication, type, duration)",1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,                    Involvement of police/emergency services ,3,1,3,7,Supplementary
+SAFETY MONITORING AND ADHERENCE,DOSING SAFETY,Standardized adverse event checks prior to discharge ,5,4,0,7,Clinical + Academic
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,ADVERSE EVENTS & HARMS,49,37,27,62,All Purposes
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,Nature and severity of event,10,4,5,16,All Purposes
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Timing of occurrence and evolution,4,3,1,7,Clinical
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    If adverse event led to drop-out,1,0,1,2,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,Acute adverse events during dosing,27,19,10,36,All Purposes
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Acute psychiatric/psychological adverse events,17,11,5,24,All Purposes
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute suicidality or self-harm,8,6,3,12,All Purposes
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute distress ,5,2,1,8,Clinical
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute dissociation,3,4,0,6,Academic
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute paranoia or delusional thoughts,3,2,0,4,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute spiritual adversity,2,3,0,4,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute aggressivity or violence,3,0,1,3,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute panic,2,1,0,3,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Acute physical/neurological adverse events,7,3,4,11,All Purposes
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute nausea/vomiting,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute pain/somatic distress,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute motor impairment,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute unexpected visual disturbances,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Acute dizziness/lightheadedness,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Falls,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Loss of consciousness,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                                        Seizure ,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,Post-acute adverse events (within several days of dose),8,5,5,13,All Purposes
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute suicidality or self-harm,2,4,3,5,Academic
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute sleep disturbances,1,1,0,2,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute mood disturbances,2,0,1,2,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute flashbacks or perceptual disturbances,1,0,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute cognitive impacts,2,0,1,2,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute somatic symptoms,1,1,0,2,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute derealization/depersonalization,1,1,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute agitation,0,1,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute manic symptoms,1,1,1,2,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute cardiovascular symptoms,2,0,1,2,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Post-acute spiritual harms,0,1,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,Short-term adverse events (within several weeks of dose),8,5,4,11,All Purposes
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Short-term onset of suicidality or self-harm,4,2,3,6,Clinical
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Short-term onset of manic symptoms,1,2,1,2,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Short-term onset of psychotic symptoms,2,2,1,4,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Short-term onset of derealization/depersonalization,1,1,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Short-term onset of spiritual harms,0,1,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,Medium- and long-term adverse events (more than one month after dose),10,7,6,16,All Purposes
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Persistent psychological harms,1,2,1,3,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Persistent physical harms,1,2,2,4,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Hallucinogen persisting perception disorder (HPPD),3,2,0,4,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Delayed suicidality or self-harm,2,2,1,4,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Persistent spiritual harms,0,1,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Trauma symptoms related to psychedelic experience,0,1,0,1,Supplementary
+SAFETY MONITORING AND ADHERENCE,ADVERSE EVENTS & HARMS,                    Disability resulting from persistent treatment harms,0,1,0,1,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,EXPERIENCE OF TREATMENT & FACILITATORS,EXPERIENCE OF TREATMENT & FACILITATORS,17,10,11,28,All Purposes
+PARTICIPANT-REPORTED EXPERIENCES,EXPERIENCE OF TREATMENT & FACILITATORS,Therapeutic/working alliance  ,11,3,2,12,Clinical
+PARTICIPANT-REPORTED EXPERIENCES,EXPERIENCE OF TREATMENT & FACILITATORS,Feelings of safety and respect ,5,2,1,7,Clinical
+PARTICIPANT-REPORTED EXPERIENCES,EXPERIENCE OF TREATMENT & FACILITATORS,Accessibility of the treatment ,1,1,5,6,Economic
+PARTICIPANT-REPORTED EXPERIENCES,EXPERIENCE OF TREATMENT & FACILITATORS,Boundary violations & ethical concerns,5,4,1,10,Clinical + Academic
+PARTICIPANT-REPORTED EXPERIENCES,EXPERIENCE OF TREATMENT & FACILITATORS,Adequacy of resources and follow-up support ,4,2,3,7,Clinical
+PARTICIPANT-REPORTED EXPERIENCES,EXPERIENCE OF TREATMENT & FACILITATORS,Cultural safety & cultural resonance,2,1,1,4,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,EXPERIENCE OF TREATMENT & FACILITATORS,Overall group cohesion (for groups)  ,1,0,0,1,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,EXPERIENCE OF TREATMENT & FACILITATORS,Adequate feelings of agency and autonomy,1,1,0,2,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,EXPERIENCE OF TREATMENT & FACILITATORS,Evaluation of practitioner's biases,1,0,0,1,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,ACUTE PSYCHEDELIC EXPERIENCE,21,20,7,33,All Purposes
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Qualitative description of experience ,9,3,3,11,All Purposes
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,                    Content discussed during non-drug sessions,5,0,0,5,Clinical
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,                    Content discussed during dosing session,2,0,0,2,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Extraordinary/spiritual/mystical content  ,9,10,0,16,Clinical + Academic
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,                    Self-transcendence  ,0,0,0,0,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,                    Awe ,1,1,0,2,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,                    Ego dissolution ,0,2,0,2,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,                    Multiplicity (parts)   ,0,0,0,0,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Challenging experiences ,6,11,0,14,Clinical + Academic
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Emotional breakthrough ,4,3,0,6,Clinical
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Intensity rating ,3,5,1,7,Academic
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Emotional valence,2,0,0,2,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Facilitator’s process observations ,4,1,0,4,Clinical
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,                    Observed moments of rupture/repair,0,0,0,0,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,                    Observed relational dynamics,0,1,0,1,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Insightfulness ,2,0,0,2,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Reliving of past ,1,1,0,1,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Boredom   ,0,0,0,0,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Communitas (for groups) ,1,0,0,1,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Synesthesia   ,0,0,0,0,Supplementary
+PARTICIPANT-REPORTED EXPERIENCES,ACUTE PSYCHEDELIC EXPERIENCE,Appraisal of set and setting ,0,0,1,1,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,MENTAL HEALTH & WELL-BEING,57,53,44,72,All Purposes
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Symptomatic changes,53,48,36,69,All Purposes
+OUTCOMES,MENTAL HEALTH & WELL-BEING,                    Primary outcome,41,31,27,54,All Purposes
+OUTCOMES,MENTAL HEALTH & WELL-BEING,                    Secondary outcomes,2,6,0,7,Academic
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Specific symptoms/diagnoses (regardless of 1°/2° diagnoses),17,17,6,29,All Purposes
+OUTCOMES,MENTAL HEALTH & WELL-BEING,                                        Major depression,13,13,5,21,All Purposes
+OUTCOMES,MENTAL HEALTH & WELL-BEING,                                        Generalized anxiety,9,9,2,13,Clinical + Academic
+OUTCOMES,MENTAL HEALTH & WELL-BEING,                                        Pain symptoms,2,1,0,2,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Quality of life ,15,16,11,27,All Purposes
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Mental wellbeing  ,12,7,3,15,All Purposes
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Psychological / cognitive flexibility  ,3,2,0,5,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Spirituality  ,2,3,0,4,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Self-representation & identity,1,0,0,1,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Sense of belonging  ,0,1,0,1,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Personal values,1,1,1,2,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Psychological insights ,3,0,0,3,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Worldview ,1,2,2,4,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,                    Ecological/nature views,0,0,0,0,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Connectedness,3,0,0,3,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,                    Connection to self,1,0,0,1,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,                    Connection to others,2,0,0,2,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Sense of purpose  ,0,1,0,1,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Self-compassion  ,1,0,0,1,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Emotional regulation  ,0,0,0,0,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Experiential avoidance ,1,1,0,2,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Mindfulness ,0,0,0,0,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Social problem-solving ,1,0,0,1,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Resilience ,0,0,0,0,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Demoralization  ,1,0,0,1,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Emotional blunting/flattening ,0,1,0,1,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Decentering ,0,0,0,0,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Death anxiety ,0,0,0,0,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Relational boundaries ,0,0,0,0,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Sense of personal achievement ,0,0,0,0,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Post-traumatic growth ,1,0,0,1,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Defense mechanisms ,0,0,0,0,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Alexithymia ,0,0,0,0,Supplementary
+OUTCOMES,MENTAL HEALTH & WELL-BEING,Theory of mind/perspective-taking assessment ,1,0,0,1,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,PSYCHOSOCIAL FUNCTIONING,19,10,17,34,All Purposes
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,"General functioning (including ADLs, IADLs)",13,6,2,17,Clinical + Academic
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,Social functioning,2,2,3,7,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,Changes in employment/disability status  ,5,2,10,16,Clinical + Economic
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,                    Occupational functioning/productivity ,5,1,9,14,Clinical + Economic
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,                    Days worked / absences ,0,0,1,1,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,                    Disability claims ,0,0,2,2,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,Criminal justice-related impacts,0,0,0,0,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,Significant life transitions ,2,2,0,3,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,                    Career change ,2,1,0,2,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,                    Moving ,0,0,0,0,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,"                    Changes in relationship status (marriage, divorce) ",2,2,0,3,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,Lifestyle & health behavior changes,10,4,3,16,All Purposes
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,                    Changes in social behaviours & community participation,0,0,2,2,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,                    Changes in dietary habits,2,1,0,3,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,                    Changes in sleep habits,0,1,0,1,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,                    Changes in physical activity habits,1,1,0,2,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,                    Changes in substance use,7,3,1,10,Clinical
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,"                                        Abuse, dependence, relapse ",2,1,1,4,Supplementary
+OUTCOMES,PSYCHOSOCIAL FUNCTIONING,Quality-Adjusted Life Years (QALY),0,0,4,4,Economic
+OUTCOMES,HEALTHCARE UTILIZATION,HEALTHCARE UTILIZATION,7,10,31,35,All Purposes
+OUTCOMES,HEALTHCARE UTILIZATION,Hospitalization/discharge,2,2,8,12,Economic
+OUTCOMES,HEALTHCARE UTILIZATION,"Changes in medications (antidepressants, anxiolytics, opiates, etc.)",1,3,5,7,Economic
+OUTCOMES,HEALTHCARE UTILIZATION,New healthcare referrals,1,2,7,8,Economic
+OUTCOMES,HEALTHCARE UTILIZATION,Other treatments initiated,2,4,9,13,Academic + Economic
+OUTCOMES,HEALTHCARE UTILIZATION,Patterns of recurrence/relapse or repeat treatment requests,1,5,6,9,Academic + Economic
+OUTCOMES,HEALTHCARE UTILIZATION,Boost/maintenance doses and psychedelic-related further interventions,1,3,5,5,Economic
+OUTCOMES,HEALTHCARE UTILIZATION,Overall costs of medical care,0,0,7,7,Economic
+OUTCOMES,GLOBAL TREATMENT APPRAISAL,GLOBAL TREATMENT APPRAISAL,8,3,4,10,All Purposes
+OUTCOMES,GLOBAL TREATMENT APPRAISAL,"Perceived benefits, harms, and costs",5,2,3,7,Clinical
+OUTCOMES,GLOBAL TREATMENT APPRAISAL,Feedback on treatment and its components,3,1,2,4,Supplementary
+OUTCOMES,GLOBAL TREATMENT APPRAISAL,Willingness to recommend the treatment   ,0,0,1,1,Supplementary
+OUTCOMES,GLOBAL TREATMENT APPRAISAL,Attribution of changes to psychedelic experience(s) ,0,0,0,0,Supplementary
+OUTCOMES,GLOBAL TREATMENT APPRAISAL,Perceived treatment mechanisms,1,1,1,1,Supplementary
+OUTCOMES,GLOBAL TREATMENT APPRAISAL,Retrospective evaluation of adequacy of information/consent,0,0,1,1,Supplementary
+OUTCOMES,OBSERVER-REPORTED OUTCOMES,OBSERVER-REPORTED OUTCOMES,1,1,0,2,Supplementary
+OUTCOMES,OBSERVER-REPORTED OUTCOMES,Treatment team ratings of effects & changes ,1,0,0,1,Supplementary
+OUTCOMES,OBSERVER-REPORTED OUTCOMES,External clinician ratings of effects & changes ,0,1,0,1,Supplementary
+OUTCOMES,OBSERVER-REPORTED OUTCOMES,Caregiver ratings of effects & changes ,0,0,0,0,Supplementary
+OUTCOMES,OBSERVER-REPORTED OUTCOMES,"Peers, family, and loved ones' ratings of effects & changes",0,0,0,0,Supplementary
